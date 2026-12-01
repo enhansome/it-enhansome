@@ -267,11 +267,11 @@
             "id": 219367092,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T20:26:46Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-01T01:06:29Z",
+            "open_issues": 14,
             "owner": "reconbot",
             "repo": "streaming-iterables",
-            "stars": 88,
+            "stars": 89,
             "topics": []
           },
           "first_seen": "2026-08-28T13:33:01.182Z"
@@ -820,7 +820,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:47:56.650Z",
+    "last_updated": "2026-12-01T18:18:51.450Z",
     "original_repository_info": {
       "archived": false,
       "description": "🦄 List of useful modules for working with async iterables",
