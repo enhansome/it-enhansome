@@ -267,7 +267,7 @@
             "id": 219367092,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:06:29Z",
+            "last_commit": "2026-12-02T16:12:53Z",
             "open_issues": 14,
             "owner": "reconbot",
             "repo": "streaming-iterables",
@@ -820,7 +820,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:18:51.450Z",
+    "last_updated": "2026-12-02T23:33:38.989Z",
     "original_repository_info": {
       "archived": false,
       "description": "🦄 List of useful modules for working with async iterables",
